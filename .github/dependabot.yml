@@ -12,6 +12,10 @@ updates:
       interval: weekly
     reviewers:
       - ovh/kms
+    groups:
+      github-actions:
+        patterns:
+          - "*"
   - package-ecosystem: "gomod" # See documentation for possible values
     directories:
       - "/"
@@ -23,3 +27,7 @@ updates:
     open-pull-requests-limit: 20
     reviewers:
       - ovh/kms
+    groups:
+      go-dependencies:
+        patterns:
+          - "*"
